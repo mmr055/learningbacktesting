@@ -1,0 +1,582 @@
+[
+  {
+    "generation": 0,
+    "best_fitness": 0.30647001620119846,
+    "avg_fitness": 0.13210118856102157,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 3
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 1.48
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1D",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 1.5,
+      "tp_r_multiple": 2.96,
+      "risk_pct": 1.95,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.30647001620119846,
+      "mean_window_fitness": 0.31913718761667037,
+      "cross_window_dispersion": 0.011907579473959994,
+      "cross_window_penalty": 0.03969193157986665,
+      "n_windows": 3,
+      "n_trades_total": 40357,
+      "window_reports": [
+        {
+          "fitness": 0.30433357351376883,
+          "profit_factor": 0.9233581015619706,
+          "win_rate_stability": 0.9887829207290828,
+          "complexity_penalty": 0.0,
+          "n_trades": 13513
+        },
+        {
+          "fitness": 0.3195873451867181,
+          "profit_factor": 0.9865995062245128,
+          "win_rate_stability": 0.971784426721552,
+          "complexity_penalty": 0.0,
+          "n_trades": 13762
+        },
+        {
+          "fitness": 0.3334906441495242,
+          "profit_factor": 1.0273335862867694,
+          "win_rate_stability": 0.9738530364462369,
+          "complexity_penalty": 0.0,
+          "n_trades": 13082
+        }
+      ]
+    }
+  },
+  {
+    "generation": 1,
+    "best_fitness": 0.30647001620119846,
+    "avg_fitness": 0.20233276836471564,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 3
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 1.48
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1D",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 1.5,
+      "tp_r_multiple": 2.96,
+      "risk_pct": 1.95,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.30647001620119846,
+      "mean_window_fitness": 0.31913718761667037,
+      "cross_window_dispersion": 0.011907579473959994,
+      "cross_window_penalty": 0.03969193157986665,
+      "n_windows": 3,
+      "n_trades_total": 40357,
+      "window_reports": [
+        {
+          "fitness": 0.30433357351376883,
+          "profit_factor": 0.9233581015619706,
+          "win_rate_stability": 0.9887829207290828,
+          "complexity_penalty": 0.0,
+          "n_trades": 13513
+        },
+        {
+          "fitness": 0.3195873451867181,
+          "profit_factor": 0.9865995062245128,
+          "win_rate_stability": 0.971784426721552,
+          "complexity_penalty": 0.0,
+          "n_trades": 13762
+        },
+        {
+          "fitness": 0.3334906441495242,
+          "profit_factor": 1.0273335862867694,
+          "win_rate_stability": 0.9738530364462369,
+          "complexity_penalty": 0.0,
+          "n_trades": 13082
+        }
+      ]
+    }
+  },
+  {
+    "generation": 2,
+    "best_fitness": 0.30647001620119846,
+    "avg_fitness": 0.16567810407865807,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 3
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 1.48
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1D",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 1.5,
+      "tp_r_multiple": 2.96,
+      "risk_pct": 1.95,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.30647001620119846,
+      "mean_window_fitness": 0.31913718761667037,
+      "cross_window_dispersion": 0.011907579473959994,
+      "cross_window_penalty": 0.03969193157986665,
+      "n_windows": 3,
+      "n_trades_total": 40357,
+      "window_reports": [
+        {
+          "fitness": 0.30433357351376883,
+          "profit_factor": 0.9233581015619706,
+          "win_rate_stability": 0.9887829207290828,
+          "complexity_penalty": 0.0,
+          "n_trades": 13513
+        },
+        {
+          "fitness": 0.3195873451867181,
+          "profit_factor": 0.9865995062245128,
+          "win_rate_stability": 0.971784426721552,
+          "complexity_penalty": 0.0,
+          "n_trades": 13762
+        },
+        {
+          "fitness": 0.3334906441495242,
+          "profit_factor": 1.0273335862867694,
+          "win_rate_stability": 0.9738530364462369,
+          "complexity_penalty": 0.0,
+          "n_trades": 13082
+        }
+      ]
+    }
+  },
+  {
+    "generation": 3,
+    "best_fitness": 0.3103754984891553,
+    "avg_fitness": 0.13195600094454554,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 5
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 0.68
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1h",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 1.19,
+      "tp_r_multiple": 2.64,
+      "risk_pct": 1.32,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.3103754984891553,
+      "mean_window_fitness": 0.3254241444941281,
+      "cross_window_dispersion": 0.013872952815193755,
+      "cross_window_penalty": 0.04624317605064585,
+      "n_windows": 3,
+      "n_trades_total": 40504,
+      "window_reports": [
+        {
+          "fitness": 0.31361879083509037,
+          "profit_factor": 0.9538734739178653,
+          "win_rate_stability": 0.986353429706847,
+          "complexity_penalty": 0.0,
+          "n_trades": 13492
+        },
+        {
+          "fitness": 0.3177561379046856,
+          "profit_factor": 0.9903879091846304,
+          "win_rate_stability": 0.9625202457276225,
+          "complexity_penalty": 0.0,
+          "n_trades": 13630
+        },
+        {
+          "fitness": 0.3448975047426083,
+          "profit_factor": 1.044674030984751,
+          "win_rate_stability": 0.9904453289151667,
+          "complexity_penalty": 0.0,
+          "n_trades": 13382
+        }
+      ]
+    }
+  },
+  {
+    "generation": 4,
+    "best_fitness": 0.3103754984891553,
+    "avg_fitness": 0.15827025920500484,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 5
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 0.68
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1h",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 1.19,
+      "tp_r_multiple": 2.64,
+      "risk_pct": 1.32,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.3103754984891553,
+      "mean_window_fitness": 0.3254241444941281,
+      "cross_window_dispersion": 0.013872952815193755,
+      "cross_window_penalty": 0.04624317605064585,
+      "n_windows": 3,
+      "n_trades_total": 40504,
+      "window_reports": [
+        {
+          "fitness": 0.31361879083509037,
+          "profit_factor": 0.9538734739178653,
+          "win_rate_stability": 0.986353429706847,
+          "complexity_penalty": 0.0,
+          "n_trades": 13492
+        },
+        {
+          "fitness": 0.3177561379046856,
+          "profit_factor": 0.9903879091846304,
+          "win_rate_stability": 0.9625202457276225,
+          "complexity_penalty": 0.0,
+          "n_trades": 13630
+        },
+        {
+          "fitness": 0.3448975047426083,
+          "profit_factor": 1.044674030984751,
+          "win_rate_stability": 0.9904453289151667,
+          "complexity_penalty": 0.0,
+          "n_trades": 13382
+        }
+      ]
+    }
+  },
+  {
+    "generation": 5,
+    "best_fitness": 0.3142566948548837,
+    "avg_fitness": 0.15500142869192537,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 5
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 0.68
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1h",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 1.08,
+      "tp_r_multiple": 2.64,
+      "risk_pct": 0.75,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.3142566948548837,
+      "mean_window_fitness": 0.3254133308619562,
+      "cross_window_dispersion": 0.010285352457000472,
+      "cross_window_penalty": 0.034284508190001575,
+      "n_windows": 3,
+      "n_trades_total": 42849,
+      "window_reports": [
+        {
+          "fitness": 0.3156431515901208,
+          "profit_factor": 0.965169442848939,
+          "win_rate_stability": 0.981101776259372,
+          "complexity_penalty": 0.0,
+          "n_trades": 14265
+        },
+        {
+          "fitness": 0.3209661961920485,
+          "profit_factor": 0.9969586108480297,
+          "win_rate_stability": 0.9658360719278887,
+          "complexity_penalty": 0.0,
+          "n_trades": 14391
+        },
+        {
+          "fitness": 0.3396306448036992,
+          "profit_factor": 1.0414226763607801,
+          "win_rate_stability": 0.978365420245682,
+          "complexity_penalty": 0.0,
+          "n_trades": 14193
+        }
+      ]
+    }
+  },
+  {
+    "generation": 6,
+    "best_fitness": 0.3142566948548837,
+    "avg_fitness": 0.20078310341839017,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 5
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 0.68
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1h",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 1.08,
+      "tp_r_multiple": 2.64,
+      "risk_pct": 0.75,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.3142566948548837,
+      "mean_window_fitness": 0.3254133308619562,
+      "cross_window_dispersion": 0.010285352457000472,
+      "cross_window_penalty": 0.034284508190001575,
+      "n_windows": 3,
+      "n_trades_total": 42849,
+      "window_reports": [
+        {
+          "fitness": 0.3156431515901208,
+          "profit_factor": 0.965169442848939,
+          "win_rate_stability": 0.981101776259372,
+          "complexity_penalty": 0.0,
+          "n_trades": 14265
+        },
+        {
+          "fitness": 0.3209661961920485,
+          "profit_factor": 0.9969586108480297,
+          "win_rate_stability": 0.9658360719278887,
+          "complexity_penalty": 0.0,
+          "n_trades": 14391
+        },
+        {
+          "fitness": 0.3396306448036992,
+          "profit_factor": 1.0414226763607801,
+          "win_rate_stability": 0.978365420245682,
+          "complexity_penalty": 0.0,
+          "n_trades": 14193
+        }
+      ]
+    }
+  },
+  {
+    "generation": 7,
+    "best_fitness": 0.3142566948548837,
+    "avg_fitness": 0.13756002072278548,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 5
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 0.68
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1h",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 1.08,
+      "tp_r_multiple": 2.64,
+      "risk_pct": 0.75,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.3142566948548837,
+      "mean_window_fitness": 0.3254133308619562,
+      "cross_window_dispersion": 0.010285352457000472,
+      "cross_window_penalty": 0.034284508190001575,
+      "n_windows": 3,
+      "n_trades_total": 42849,
+      "window_reports": [
+        {
+          "fitness": 0.3156431515901208,
+          "profit_factor": 0.965169442848939,
+          "win_rate_stability": 0.981101776259372,
+          "complexity_penalty": 0.0,
+          "n_trades": 14265
+        },
+        {
+          "fitness": 0.3209661961920485,
+          "profit_factor": 0.9969586108480297,
+          "win_rate_stability": 0.9658360719278887,
+          "complexity_penalty": 0.0,
+          "n_trades": 14391
+        },
+        {
+          "fitness": 0.3396306448036992,
+          "profit_factor": 1.0414226763607801,
+          "win_rate_stability": 0.978365420245682,
+          "complexity_penalty": 0.0,
+          "n_trades": 14193
+        }
+      ]
+    }
+  },
+  {
+    "generation": 8,
+    "best_fitness": 0.32202905293861406,
+    "avg_fitness": 0.19617371665839237,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 3
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 0.68
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1h",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 0.73,
+      "tp_r_multiple": 2.64,
+      "risk_pct": 0.75,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.32202905293861406,
+      "mean_window_fitness": 0.33181952339956494,
+      "cross_window_dispersion": 0.008851622436780074,
+      "cross_window_penalty": 0.029505408122600246,
+      "n_windows": 3,
+      "n_trades_total": 65131,
+      "window_reports": [
+        {
+          "fitness": 0.3198317861624309,
+          "profit_factor": 0.9712609080561542,
+          "win_rate_stability": 0.9878863140982288,
+          "complexity_penalty": 0.0,
+          "n_trades": 21632
+        },
+        {
+          "fitness": 0.33469130191772883,
+          "profit_factor": 1.0202760030667017,
+          "win_rate_stability": 0.9841198878883599,
+          "complexity_penalty": 0.0,
+          "n_trades": 21701
+        },
+        {
+          "fitness": 0.3409354821185351,
+          "profit_factor": 1.0300714285714268,
+          "win_rate_stability": 0.9929471083127729,
+          "complexity_penalty": 0.0,
+          "n_trades": 21798
+        }
+      ]
+    }
+  },
+  {
+    "generation": 9,
+    "best_fitness": 0.32202905293861406,
+    "avg_fitness": 0.1785399646177907,
+    "best_genome": {
+      "direction": "long",
+      "entry_block": "break_of_structure",
+      "entry_params": {
+        "width": 3
+      },
+      "use_volume_filter": false,
+      "volume_params": {
+        "window": 50,
+        "z_threshold": 0.68
+      },
+      "use_mtf_filter": false,
+      "mtf_params": {
+        "htf": "1h",
+        "mode": "confluence",
+        "width": 2
+      },
+      "stop_atr_mult": 0.73,
+      "tp_r_multiple": 2.64,
+      "risk_pct": 0.75,
+      "max_bars_in_trade": 400
+    },
+    "best_report": {
+      "fitness": 0.32202905293861406,
+      "mean_window_fitness": 0.33181952339956494,
+      "cross_window_dispersion": 0.008851622436780074,
+      "cross_window_penalty": 0.029505408122600246,
+      "n_windows": 3,
+      "n_trades_total": 65131,
+      "window_reports": [
+        {
+          "fitness": 0.3198317861624309,
+          "profit_factor": 0.9712609080561542,
+          "win_rate_stability": 0.9878863140982288,
+          "complexity_penalty": 0.0,
+          "n_trades": 21632
+        },
+        {
+          "fitness": 0.33469130191772883,
+          "profit_factor": 1.0202760030667017,
+          "win_rate_stability": 0.9841198878883599,
+          "complexity_penalty": 0.0,
+          "n_trades": 21701
+        },
+        {
+          "fitness": 0.3409354821185351,
+          "profit_factor": 1.0300714285714268,
+          "win_rate_stability": 0.9929471083127729,
+          "complexity_penalty": 0.0,
+          "n_trades": 21798
+        }
+      ]
+    }
+  }
+]
