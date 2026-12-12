@@ -1,0 +1,200 @@
+{
+  "run_id": "run_20261212T161506Z",
+  "split_info": {
+    "insample_start": "2021-01-03 23:00:00+00:00",
+    "insample_end": "2025-12-30 23:59:00+00:00",
+    "oos_start": "2026-01-01 23:00:00+00:00",
+    "oos_end": "2026-06-29 23:59:00+00:00",
+    "insample_rows": 1751831,
+    "oos_rows": 173277
+  },
+  "genome": {
+    "direction": "short",
+    "entry_block": "opening_range",
+    "entry_params": {
+      "session_start_hour": 13,
+      "duration_min": 30
+    },
+    "use_volume_filter": false,
+    "volume_params": {
+      "window": 20,
+      "z_threshold": 2.11
+    },
+    "use_mtf_filter": false,
+    "mtf_params": {
+      "htf": "4h",
+      "mode": "trend_bias",
+      "width": 2
+    },
+    "stop_atr_mult": 0.56,
+    "tp_r_multiple": 3.23,
+    "risk_pct": 1.53,
+    "max_bars_in_trade": 400
+  },
+  "insample_fitness": {
+    "fitness": 0.3241095304503998,
+    "mean_window_fitness": 0.3340195813647957,
+    "cross_window_dispersion": 0.008900721515101271,
+    "cross_window_penalty": 0.02966907171700424,
+    "n_windows": 3,
+    "n_trades_total": 5026,
+    "window_reports": [
+      {
+        "fitness": 0.3298680086892323,
+        "profit_factor": 1.0629336734693926,
+        "win_rate_stability": 0.9310120196283279,
+        "complexity_penalty": 0.0,
+        "n_trades": 1563
+      },
+      {
+        "fitness": 0.34638650945039706,
+        "profit_factor": 1.13639416058396,
+        "win_rate_stability": 0.9144358220014059,
+        "complexity_penalty": 0.0,
+        "n_trades": 1852
+      },
+      {
+        "fitness": 0.3258042259547578,
+        "profit_factor": 1.0562685337726672,
+        "win_rate_stability": 0.9253448783267784,
+        "complexity_penalty": 0.0,
+        "n_trades": 1611
+      }
+    ]
+  },
+  "oos_metrics": {
+    "n_trades": 646,
+    "profit_factor": 0.8936758893280654,
+    "win_rate": 0.21671826625386997,
+    "net_pnl": -82313.99999999773,
+    "avg_r": -0.08328173374612773,
+    "max_dd": 150383.6999999997,
+    "sharpe_ratio": -0.047749214362492576
+  },
+  "permutation_test": {
+    "n_permutations": 300,
+    "realized_max_dd": 150383.6999999997,
+    "shuffled_dd_min": 80783.99999999777,
+    "shuffled_dd_max": 186124.49999999526,
+    "shuffled_dd_median": 116578.3499999994,
+    "shuffled_dd_p95": 156039.34500000076,
+    "realized_dd_percentile": 93.0,
+    "interpretation": "realized drawdown sits near the pessimistic (high) end \u2014 treat live risk budget with extra caution"
+  },
+  "bootstrap": {
+    "n_trades": 646,
+    "ev_dollar_point": -127.42105263157544,
+    "ev_r_point": -0.08328173374612773,
+    "ev_dollar_ci95": [
+      -327.789473684211,
+      72.94736842105938
+    ],
+    "ev_r_ci95": [
+      -0.21424148606811177,
+      0.04767801857585582
+    ],
+    "p_ev_dollar_leq_0": 0.8874,
+    "p_ev_r_leq_0": 0.8874
+  },
+  "monte_carlo": {
+    "n_simulations": 5000,
+    "trades_per_sim": 646,
+    "max_dd_percentiles": {
+      "50": 121497.30000000348,
+      "75": 159039.67499999312,
+      "90": 192571.91999999832,
+      "95": 215762.89499999952,
+      "99": 255534.6329999774
+    },
+    "terminal_pnl_percentiles": {
+      "5": -192336.30000000095,
+      "25": -127617.30000000003,
+      "50": -82313.999999997,
+      "75": -37010.699999997254,
+      "95": 27708.299999998908
+    },
+    "p_maxdd_gte_realized": 0.3002
+  },
+  "walk_forward": {
+    "n_windows": 1,
+    "profitable_windows": 0,
+    "profitable_window_pct": 0.0,
+    "windows": [
+      {
+        "start": "2026-01-01 23:00:00+00:00",
+        "end": "2027-01-01 23:00:00+00:00",
+        "n_trades": 646,
+        "profit_factor": 0.8936758893280654,
+        "win_rate": 0.21671826625386997,
+        "net_pnl": -82313.99999999773,
+        "avg_r": -0.08328173374612773,
+        "max_dd": 150383.6999999997,
+        "sharpe_ratio": -0.047749214362492576
+      }
+    ]
+  },
+  "cost_adjusted_metrics": {
+    "n_trades": 646,
+    "profit_factor": 0.881614278681062,
+    "win_rate": 0.21517027863777088,
+    "net_pnl": -92145.099999998,
+    "avg_r": -0.09322841417268458,
+    "max_dd": 152588.49999999965,
+    "sharpe_ratio": -0.05359109933981412
+  },
+  "slippage_stress": {
+    "0_tick_slippage": {
+      "n_trades": 646,
+      "profit_factor": 0.8897116828387664,
+      "win_rate": 0.21671826625386997,
+      "net_pnl": -85673.19999999776,
+      "avg_r": -0.08668042655658525,
+      "max_dd": 152588.49999999965,
+      "sharpe_ratio": -0.04969783988046631
+    },
+    "1_tick_slippage": {
+      "n_trades": 646,
+      "profit_factor": 0.881614278681062,
+      "win_rate": 0.21517027863777088,
+      "net_pnl": -92145.099999998,
+      "avg_r": -0.09322841417268458,
+      "max_dd": 152588.49999999965,
+      "sharpe_ratio": -0.05359109933981412
+    },
+    "2_tick_slippage": {
+      "n_trades": 647,
+      "profit_factor": 0.8798788175025563,
+      "win_rate": 0.21483771251931993,
+      "net_pnl": -93680.29999999766,
+      "avg_r": -0.0946351688537318,
+      "max_dd": 154123.6999999993,
+      "sharpe_ratio": -0.05443037633223673
+    },
+    "3_tick_slippage": {
+      "n_trades": 648,
+      "profit_factor": 0.8781501754249484,
+      "win_rate": 0.21450617283950618,
+      "net_pnl": -95215.49999999734,
+      "avg_r": -0.09603758169934369,
+      "max_dd": 160595.59999999934,
+      "sharpe_ratio": -0.05526805743615442
+    }
+  },
+  "verdict": {
+    "passed": false,
+    "checks": {
+      "n_trades_ok": true,
+      "profit_factor_ok": false,
+      "return_over_maxdd_ok": false,
+      "bootstrap_significance_ok": false,
+      "walk_forward_ok": false
+    },
+    "thresholds": {
+      "min_oos_trades": 100,
+      "min_profit_factor": 1.2,
+      "min_return_over_maxdd": 3.0,
+      "max_p_ev_leq_0": 0.05,
+      "min_profitable_walkforward_pct": 0.6
+    }
+  }
+}
